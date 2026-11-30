@@ -109,6 +109,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0038-count-and-say](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/0038-count-and-say) |
 | [0125-valid-palindrome](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/0392-is-subsequence) |
