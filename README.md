@@ -26,6 +26,7 @@
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1652-defuse-the-bomb](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/1652-defuse-the-bomb) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1991-find-the-middle-index-in-array](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/1991-find-the-middle-index-in-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -116,6 +117,7 @@
 | [0443-string-compression](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/0443-string-compression) |
 | [0763-partition-labels](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/0763-partition-labels) |
 | [0784-letter-case-permutation](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/0784-letter-case-permutation) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ankursharma9118-cmyk/LeetCode-Problem-/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Backtracking
 |  |
 | ------- |
